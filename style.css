@@ -219,6 +219,9 @@ ul {
     border-radius:10px;
     padding:10px;
 }
+.contacts:hover{
+    opacity: 0.9;
+}
 
 .nav-links ul {
     display: flex;
@@ -592,6 +595,7 @@ ul {
     display: flex;
     flex-direction: column;
     transition: transform 0.3s;
+    overflow: hidden;
 }
 
 .news-card:hover {
@@ -610,12 +614,23 @@ ul {
 .news-card h4 {
     margin-bottom: 10px;
     color: var(--primary-color);
+    flex-grow: 1;
 }
 
 .link-blue {
-    color: var(--accent-color1);
+    background-color: #007bff;
+    color: var(--white);
+    padding: 10px 15px;
+    border-radius: 30px;
+    display: inline-block;
+    text-align: center;
+    width: 35%;
     font-weight: 600;
     margin-top: auto;
+}
+
+.link-blue:hover {
+    background-color: #0056b3;
 }
 /* 
     SECTION: MAP
