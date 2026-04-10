@@ -3,7 +3,7 @@
 async function conseguirNoticias() {
     const apiKey = CONFIG.GNEWS_API_KEY;
     const query = `Health`;
-    const url = `https://gnews.io/api/v4/search?q=${encodeURIComponent(query)}&lang=pt&country=pt&max=3&token=${apiKey}`;
+    const url = `https://gnews.io/api/v4/search?q=${encodeURIComponent(query)}&lang=pt&country=pt&max=6&token=${apiKey}`;
 
     try {
         const response = await fetch(url);
